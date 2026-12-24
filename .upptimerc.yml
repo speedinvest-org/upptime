@@ -3,17 +3,18 @@ owner: speedinvest-org # Your GitHub organization or username, where this reposi
 repo: upptime # The name of this repository
 
 workflowSchedule:
-  uptime: "*/30 * * * *"
+  #uptime: "*/30 * * * *"
+  uptime: "1 1 1 1 1"
 
 sites:
   - name: Speedinvest
     url: https://www.speedinvest.com
-  - name: Speedinvest Portal
-    url: https://portal.speedinvest.com
-  - name: Speedinvest Remote Desktop
-    url: $SI_REMOTE
-  - name: Google
-    url: https://www.google.com
+  #- name: Speedinvest Portal
+  #  url: https://portal.speedinvest.com
+  #- name: Speedinvest Remote Desktop
+  #  url: $SI_REMOTE
+  #- name: Google
+  #  url: https://www.google.com
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
